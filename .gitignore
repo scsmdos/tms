@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env*.local
+
+# Build outputs
+dist/
+build/
+web-build/
+out/
+.next/
+bin/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Mobile specifc (EmployeeTrackerApp)
+.expo/
+android/
+ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.kotlin/
+.metro-health-check*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Database
+*.sqlite
+
+# Laravel Specific
+/tms-backend/public/storage
+/tms-backend/storage/*.key
+/tms-backend/storage/framework/cache/data/*
+/tms-backend/storage/framework/views/*.php
+/tms-backend/storage/framework/sessions/*
+/tms-backend/storage/logs/*.log
+/tms-backend/vendor/
+
+# General
+tms-backend.zip
